@@ -33,3 +33,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Original iPhone media (web versions are .jpg/.mp4)
+public/MEAM5160_Minigolf_portfolio/*.HEIC
+public/MEAM5160_Minigolf_portfolio/*.MOV

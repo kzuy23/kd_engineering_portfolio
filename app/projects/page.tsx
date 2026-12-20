@@ -7,6 +7,14 @@ import Link from "next/link";
 
 const projects = [
   {
+    id: 10,
+    title: "MiniGolf: Camera Guided Ball Control",
+    category: "Robotics",
+    description: "Two axis tilting golf green that tracks the ball with a camera, detects obstacles, plans an A* path, and rolls the ball into the hole using Model Predictive Control.",
+    image: "/MEAM5160_Minigolf_portfolio/General_view.jpg",
+    skills: ["MPC", "OpenCV", "Python", "ESP32", "KiCad"],
+  },
+  {
     id: 1,
     title: "FedKoE: Federated Multimodal Learning",
     category: "Research",
