@@ -306,28 +306,35 @@ export default function MiniGolfProject() {
                   <li className="flex items-start gap-3">
                     <span className="text-purple-400 mt-1 text-xl">•</span>
                     <span className="leading-relaxed">
-                      The ball reached the hole in 4 out of 4 consecutive runs without obstacles, taking 7.6 to 13.6 seconds each.
+                      Reached the hole in 40 out of 40 runs with different obstacle placements, showing consistent performance.
                     </span>
                   </li>
 
                   <li className="flex items-start gap-3">
                     <span className="text-purple-400 mt-1 text-xl">•</span>
                     <span className="leading-relaxed">
-                      Followed paths with up to 10 corners around two L shaped obstacles in 20 to 25 seconds, keeping at least 1.2 cm of clearance.
+                      Detected obstacles of any shape and color, such as L shaped blocks, boxes, and a phone, as long as they contrast with the green court.
                     </span>
                   </li>
 
                   <li className="flex items-start gap-3">
                     <span className="text-purple-400 mt-1 text-xl">•</span>
                     <span className="leading-relaxed">
-                      Measured platform angles matched 94 to 100 percent of the commanded tilt angles in IMU tests.
+                      Maintained 100 percent ball tracking during obstacle runs, with automatic recovery when the ball was lost near the walls.
                     </span>
                   </li>
 
                   <li className="flex items-start gap-3">
                     <span className="text-purple-400 mt-1 text-xl">•</span>
                     <span className="leading-relaxed">
-                      Diagnosed real issues from logged data, such as a domed plate and a stuck ball, and added compensation for each.
+                      Kept the ball at least 1.2 cm away from every obstacle while following paths with up to 10 corners.
+                    </span>
+                  </li>
+
+                  <li className="flex items-start gap-3">
+                    <span className="text-purple-400 mt-1 text-xl">•</span>
+                    <span className="leading-relaxed">
+                      Verified the tilt mapping with an IMU, where measured platform angles matched 94 to 100 percent of the commanded angles.
                     </span>
                   </li>
                 </ul>
